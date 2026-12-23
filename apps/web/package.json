@@ -38,6 +38,6 @@
     "braces": "^3.0.3",
     "micromatch": "^4.0.8",
     "tinypool": "^2.2.0",
-    "postcss-selector-parser": "^7.1.6"
+    "postcss-selector-parser": "^7.2.1"
   }
 }
